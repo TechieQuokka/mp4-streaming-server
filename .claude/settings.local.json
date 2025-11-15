@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nul)",
+      "Bash(dir /s /b \"C:\\Users\\seung\\Rust\\Laboratory\\tanda\\streaming\")",
+      "Bash(findstr:*)",
+      "Bash(find:*)",
+      "Bash(cargo build:*)",
+      "Bash(python protocol.py:*)",
+      "Bash(cargo run:*)",
+      "Bash(timeout:*)",
+      "Bash(python:*)",
+      "Bash(ping:*)",
+      "Bash(dir /s /b \"C:\\Users\\seung\\Rust\\Laboratory\\tanda\\streaming\\*.mp4\")",
+      "Bash(ffmpeg:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git reset:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

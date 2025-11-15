@@ -1,0 +1,52 @@
+# Rust build artifacts
+/target/
+**/target/
+Cargo.lock
+
+# Debug artifacts
+**/*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Build outputs
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test and coverage
+*.profraw
+*.profdata
+
+# Temporary files
+*.tmp
+*.temp
+nul
+
+# Data directories - exclude large video files
+/data/
+**/data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Environment files
+.env
+.env.local
